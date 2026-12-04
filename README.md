@@ -1,16 +1,15 @@
-## Hi there 👋
+Hi there 👋
 
-<!--
-**btech2026sainathr-png/btech2026sainathr-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Sainath Rai
 
-Here are some ideas to get you started:
+🎓 BTech CSE Student (AI & ML) at ITM Skills University.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 I'm passionate about technology, programming, Artificial Intelligence and Machine Learning.
+
+🚀 About Me
+
+- 🌱 Currently learning Programming and AI & ML.
+- 💡 Interested in Artificial Intelligence and Cybersecurity.
+- 🔍 Exploring new technologies and building projects.
+- 🎯 My goal is to become a skilled Software engeenering
+  
