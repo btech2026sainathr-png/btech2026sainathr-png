@@ -1,4 +1,4 @@
-Hi there 👋
+
 
 I'm Sainath Rai
 
@@ -6,10 +6,10 @@ I'm Sainath Rai
 
 💻 I'm passionate about technology, programming, Artificial Intelligence and Machine Learning.
 
-🚀 About Me
+ About Me
 
-- 🌱 Currently learning Programming and AI & ML.
-- 💡 Interested in Artificial Intelligence and Cybersecurity.
-- 🔍 Exploring new technologies and building projects.
-- 🎯 My goal is to become a skilled Software engeenering
+-  Currently learning Programming and AI & ML.
+- Interested in Artificial Intelligence and Cybersecurity.
+-  Exploring new technologies and building projects.
+- My goal is to become a skilled Software engeenering
   
